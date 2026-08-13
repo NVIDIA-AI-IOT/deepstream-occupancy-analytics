@@ -227,10 +227,13 @@ typedef struct NvDsEventMsgMeta {
   /** Holds the size of the custom object at @a extMsg. */
   guint extMsgSize;
   
-  /*My data*/
+  /** Holds the number of objects currently within the region of interest. */
   guint occupancy;
+  /** Holds the source ID associated with the event. */
   guint source_id;
+  /** Holds the cumulative count of objects that entered the region. */
   guint lccum_cnt_entry;
+  /** Holds the cumulative count of objects that exited the region. */
   guint lccum_cnt_exit;
 } NvDsEventMsgMeta;
 
