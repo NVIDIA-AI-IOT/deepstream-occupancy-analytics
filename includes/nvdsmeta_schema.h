@@ -73,8 +73,11 @@ typedef enum NvDsObjectType {
   NVDS_OBJECT_TYPE_CUSTOM = 0x101,
   /** "object" key will be missing in the schema */
   NVDS_OBJECT_TYPE_UNKNOWN = 0x102,
-  NVDS_OBEJCT_TYPE_FORCE32 = 0x7FFFFFFF
+  NVDS_OBJECT_TYPE_FORCE32 = 0x7FFFFFFF
 } NvDsObjectType;
+
+/** Backward-compatible alias for the misspelled enum member. */
+#define NVDS_OBEJCT_TYPE_FORCE32 NVDS_OBJECT_TYPE_FORCE32
 
 /**
  * Defines payload type flags.
